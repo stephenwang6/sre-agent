@@ -11,11 +11,7 @@
 """
 from __future__ import annotations
 
-import sys
-
-sys.path.insert(0, "/data/AI-Native-SRE")
-
-from sre_agent.client import NetBoxClient, NetBoxError  # noqa: E402
+from sre_agent.client import NetBoxClient, NetBoxError
 
 SITE_SLUG = "bj-a-dc"
 SITE_NAME = "北京A数据中心"
